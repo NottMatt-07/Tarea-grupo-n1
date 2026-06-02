@@ -1,0 +1,28 @@
+.caja {
+    background-color: #74B9FF;
+    width: 1889px;
+    height: 100px;
+    font-size: 16px;
+}
+
+.bloque {
+    background-color: white;
+    width: 1889px;
+    height: 180px;
+    font-size: 18px;
+}
+
+.panel {
+    background-color: #ffdb29;
+    width: 1889px;
+    height: 100px;
+    font-size: 14px;
+}
+
+#caja-principal {
+    background-color: #000000;
+}
+
+#bloque-principal {
+    background-color: #000000;
+}
